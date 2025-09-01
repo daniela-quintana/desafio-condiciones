@@ -1,0 +1,126 @@
+ body {
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   max-width: 900px;
+   margin: 0 auto;
+   padding: 20px;
+   background-color: #f8f9fa;
+   color: #333;
+   line-height: 1.6;
+ }
+
+ h1 {
+   text-align: center;
+   color: #2c3e50;
+   margin-bottom: 30px;
+   font-weight: 300;
+ }
+
+ .section {
+   background-color: white;
+   margin-bottom: 40px;
+   padding: 25px;
+   border-radius: 8px;
+   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+ }
+
+ h2 {
+   color: #042452;
+   margin: 10px 0;
+   font-weight: 400;
+   font-size: 1.5rem;
+ }
+
+ .image-border {
+   width: 200px;
+   height: 250px;
+   cursor: pointer;
+   display: block;
+   margin: 0 auto;
+   object-fit: cover;
+   border-radius: 4px;
+ }
+
+ .stickers-container {
+   display: flex;
+   justify-content: center;
+   gap: 30px;
+   margin: 30px 0 15px 0;
+   flex-wrap: wrap;
+ }
+
+ .sticker-item {
+   text-align: center;
+ }
+
+ .sticker-image {
+    height: 200px;
+    display: block;
+    margin: 10px;
+    object-fit: cover;
+ }
+
+ .sticker-input {
+   width: 70px;
+   padding: 8px;
+   text-align: center;
+   border: 1px solid #ddd;
+   border-radius: 4px;
+   font-size: 16px;
+ }
+
+ .sticker-input:focus {
+   border-color: #6ac7e1;
+   outline: none;
+ }
+
+ .button {
+   padding: 14px 24px;
+   background-color: #042452;
+   color: white;
+   border: none;
+   border-radius: 4px;
+   cursor: pointer;
+   font-size: 16px;
+   display: block;
+   margin: 30px auto 0 auto;
+   transition: background-color 0.2s;
+ }
+
+ .button:hover {
+   background-color: #3498db;
+ }
+
+ .result {
+    text-align: center;
+    font-size: 16px;
+    min-height: 24px;
+}
+
+ .password-container {
+   display: flex;
+   justify-content: center;
+   gap: 10px;
+   margin: 30px auto 0 auto;
+ }
+
+ .password-select {
+   padding: 8px;
+   border: 1px solid #ddd;
+   border-radius: 4px;
+   font-size: 16px;
+   width: 70px;
+   text-align: center;
+ }
+
+ .instructions {
+   margin-bottom: 20px;
+   color: #666;
+ }
+
+ .success {
+   color: #27ae60;
+ }
+
+ .error {
+   color: #ed223d;
+ }
